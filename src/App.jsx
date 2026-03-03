@@ -1,4 +1,4 @@
-import './App.css';
+kand's./App.css';
 
 function App() {
   return (
